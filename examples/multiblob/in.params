@@ -1,0 +1,10 @@
+0.03296 # monomer number density in units of Ang^-3
+300 #total number of monomers
+6 # number of soft blobs PER CHAIN!
+970.0 # Rg^2 in units of Ang^2
+-9.033 #cnot
+503.17 #temperature K
+0.0784  # deltar related to the integration step in Fourier Transform,, units Ang
+0.0100  # deltak related to generating the tabulated potential, units Ang-1
+4001  # knum: number of k points
+1 #1 for LAMMPS script with NVT ensemble; 2 for NVE

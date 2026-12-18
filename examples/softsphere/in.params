@@ -1,0 +1,9 @@
+0.031 # monomer number density in units of Ang^-3
+30 #total number of monomers
+76.19 # Rg^2 in units of Ang^2
+-14.62351476386213  #cnot
+503.168 #temperature K
+2  #cut
+1 #1 for NVT ensemble; 2 for NVE
+14 # monomer mass (g/mol)
+1.0 # timestep (fs)
