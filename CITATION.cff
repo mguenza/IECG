@@ -17,3 +17,5 @@ version: "2.0.0"
 license: GPL-3.0-only
 repository-code: "https://github.com/mguenza/IECG"
 url: "https://iecgsim.uoregon.edu/"
+doi: 10.5281/zenodo.25364566
+date-released: 2026-12-18
