@@ -26,7 +26,7 @@ The original distribution was governed by the University of Oregon IECG Software
 - Preservation and documentation of the original software's scientific provenance.
 - Preparation of updated software and documentation for public distribution.
 
-### Release candidate
+### Version 2.0.0 — First open-source release
 
 - Combine the established soft-sphere implementation and Hayden Brandt's modernized constant-c0 multiblob implementation.
 - Restore original developer acknowledgments and include historical scientific references.
