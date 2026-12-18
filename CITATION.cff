@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Integral Equation Coarse-Graining (IECG)"
+message: "Please cite this software release and the relevant original IECG theoretical publications."
+type: software
+authors:
+  - family-names: Guenza
+    given-names: Marina G.
+  - family-names: McCarty
+    given-names: J.
+  - family-names: Clark
+    given-names: A. J.
+  - family-names: Dinpajooh
+    given-names: M.
+  - family-names: Brandt
+    given-names: Hayden
+version: "2.0.0"
+license: GPL-3.0-only
+repository-code: "https://github.com/mguenza/IECG"
+url: "https://iecgsim.uoregon.edu/"
