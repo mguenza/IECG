@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+DATA_OUT_SoftSphere/
+DATA_OUT_MB_AVE/
