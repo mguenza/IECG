@@ -1,5 +1,7 @@
 # Integral Equation Coarse-Graining (IECG)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25364566.svg)](https://doi.org/10.5281/zenodo.25364566)
+
 **Original University of Oregon Software — Ongoing Development**
 
 Copyright © University of Oregon
